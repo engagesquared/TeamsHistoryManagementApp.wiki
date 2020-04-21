@@ -1,4 +1,4 @@
-![Architecture](/.attachments/Architecture-be19d134-721a-4c00-b5e2-2bf4140cdf41.png)
+![Architecture](./.attachments/Architecture-be19d134-721a-4c00-b5e2-2bf4140cdf41.png)
 
 **Bot Technical Details**
 
