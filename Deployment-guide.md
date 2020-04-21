@@ -116,7 +116,6 @@ We recommend that you copy these values into a text file, using an application l
 11. Once the deployment has finished, you would be directed to a page that has the following fields:
     * botId - This is the Microsoft Application ID for the Teams History bot.
     * appDomain - This is the base domain for the Teams History Bot.
-    * graphAdAppconnectionStringName - This is the OAuth connection string name for the bot app.
 
 
 
@@ -134,7 +133,7 @@ The next step is to register with your bot the Graph API Azure AD application th
 
 4. Fill in the form as follows:
 
-    1. For **Name**, enter a name for your connection. It is a name from "graphAdAppconnectionStringName" param in the step 2.11.
+    1. For **Name**, enter "GraphAdAppConnectionString".
     2. For **Service Provider**, select **Azure Active Directory v2**. Once you select this, the Azure AD-specific fields will be displayed.
     3. For **Client id**, enter the application (client) ID that you recorded for your GraphAPI Azure AD application.
     4. For **Client secret**, enter the secret that you created to grant the bot access to the GraphAPI Azure AD app.
