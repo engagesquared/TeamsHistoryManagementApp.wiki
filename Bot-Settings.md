@@ -1,6 +1,6 @@
 # Bot Settings
 
-![Azure App Service settings](/.attachments/settings-e1833ea7-2666-4ee4-b649-05883a1eee96.png)
+![Azure App Service settings](./.attachments/settings-e1833ea7-2666-4ee4-b649-05883a1eee96.png)
 
 Azure App Service has next settings:
 - `ReportFileFormats` - semicolumn separated list of file formats to export history. Supported formats:  PDF;HTML;TXT;JSON.
