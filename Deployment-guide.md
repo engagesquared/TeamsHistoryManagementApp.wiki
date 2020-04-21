@@ -9,7 +9,7 @@ To begin, you will need:
 * OneDrive should be enabled for users on the tenant. (Bot works with user's personal OneDrive, users must have OneDrive license)
 
 # Step 1: Register Azure AD applications
-##Bot App
+## Bot App
 Register Azure AD application in your tenant's directory for the bot.
 
 1. Log in to the Azure Portal for your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
@@ -19,7 +19,7 @@ Register Azure AD application in your tenant's directory for the bot.
     2. **Supported account types**: Select "Accounts in any organizational directory"
     3. Leave the "Redirect URI" field blank.
 
-    ![Azure AD app registration page](/.attachments/multitenant_app_creation-41ddbcb7-ac03-4840-81da-87dd96141703.png)
+    ![Azure AD app registration page](./.attachments/multitenant_app_creation-41ddbcb7-ac03-4840-81da-87dd96141703.png)
 
 3. Click on the "Register" button.
 
@@ -27,7 +27,7 @@ Register Azure AD application in your tenant's directory for the bot.
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
 
-    ![Azure AD app overview page](/.attachments/multitenant_app_secret-c1c92b9a-fb7e-4d6f-8da5-11b6d014e683.png)
+    ![Azure AD app overview page](./.attachments/multitenant_app_secret-c1c92b9a-fb7e-4d6f-8da5-11b6d014e683.png)
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -64,10 +64,10 @@ Register another Azure AD application in your tenant's directory for a bot servi
    4. Click **Add permissions**. (The first time a user accesses this app through the bot, they will need to grant consent.)
    5. Grant Admin consent for all accounts in the tenant.
 
-![Azure AD app permissions](/.attachments/admin_consent-f35f101f-0b00-4325-9699-15c822662daf.png)
+![Azure AD app permissions](./.attachments/admin_consent-f35f101f-0b00-4325-9699-15c822662daf.png)
 
 
-##At this point you have 5 unique values:
+## At this point you have 5 unique values:
 * Application (client) ID for the bot app
 * Client secret for the bot app
 * Application (client) ID for the GraphAPI bot app
@@ -132,7 +132,7 @@ The next step is to register with your bot the Graph API Azure AD application th
 
 3. Under **OAuth Connection Settings** near the bottom of the page, click **Add Setting**.
 
-![Azure Web App Bot](/.attachments/conn-95df9374-5fee-44cd-93bb-9af37719517f.png)
+![Azure Web App Bot](./.attachments/conn-95df9374-5fee-44cd-93bb-9af37719517f.png)
 
 4. Fill in the form as follows:
 
