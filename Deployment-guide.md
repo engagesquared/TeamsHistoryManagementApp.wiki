@@ -80,9 +80,7 @@ We recommend that you copy these values into a text file, using an application l
 # Step 2: Deploy to your Azure subscription
 1. Click on the "Deploy to Azure" button below.
   
-**After pushing to public Git repo, update link to the /Deploy/azureDeploy.json file link. Should be : https://portal.azure.com/#create/Microsoft.Template/uri/[Encoded link to json file]**
-
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](#)
+[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2FTeamsHistoryManagementApp%2Fmaster%2FDeployment%2FazureDeployment.json)
 
 2. When prompted, log in to your Azure subscription.
 
