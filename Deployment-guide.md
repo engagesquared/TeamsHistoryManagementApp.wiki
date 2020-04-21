@@ -31,7 +31,7 @@ Register Azure AD application in your tenant's directory for the bot.
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 
-##Bot Graph API App
+## Bot Graph API App
 Register another Azure AD application in your tenant's directory for a bot service to access Graph API. Bot uses a [**Graph API**](https://docs.microsoft.com/en-us/graph/use-the-api) for messages extraction.
 
 
@@ -141,7 +141,7 @@ The next step is to register with your bot the Graph API Azure AD application th
     5. For **Tenant ID**, enter the directory (tenant) ID that your recorded earlier for your GraphAPI Azure AD app.
 
     6. For **Scopes**, enter the names of the permission you chose from application registration:
-       `openid profile User.Read Chat.Read Files.ReadWrite.All`.
+       `openid profile User.Read ChannelMessage.Read.All Chat.Read Files.ReadWrite.All`.
         > **Scopes** takes a case-sensitive, space-separated list of values.
 
 5. Click **Save**.
