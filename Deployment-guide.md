@@ -88,7 +88,7 @@ We recommend that you copy these values into a text file, using an application l
 
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
 
-![Azure Template](/.attachments/template-d0e26364-8181-4650-bd13-8eba986ff8f3.png)
+![Azure Template](./.attachments/template-d0e26364-8181-4650-bd13-8eba986ff8f3.png)
 
 4. Select a subscription and resource group.
    * We recommend creating a new resource group.
