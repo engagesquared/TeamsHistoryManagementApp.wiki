@@ -1,6 +1,6 @@
 # TEAMS BOT - EXTRACTION BOT
 
-| [Deployment guide](/engagesquared/TeamsHistoryManagementApp/wiki/Deployment-guide) | [App Settings](/Bot-Settings) | [Limitations](/Known-limitations) | [Cost estimate](/Cost-estimate) | [Architecture](/Solution-overview) |
+| [Deployment guide](/engagesquared/TeamsHistoryManagementApp/wiki/Deployment-guide) | [App Settings](./Bot-Settings) | [Limitations](/Known-limitations) | [Cost estimate](/Cost-estimate) | [Architecture](/Solution-overview) |
 |-|-|-|-|-|
 
 ## Short description
