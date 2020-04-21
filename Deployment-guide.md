@@ -146,29 +146,7 @@ The next step is to register with your bot the Graph API Azure AD application th
 
 5. Click **Save**.
 
-# Step 4: Update AppSettings.json 
-Open project files and update `appsettings.json` with your newly created Azure Services.
-You can find these values in Azure under the **Web-App App Service** > **Configuration**.
-
-```
-{
-  "TenantId": "<<TenantId>>",
-  "MicrosoftAppId": "<<MicrosoftAppId>>",
-  "MicrosoftAppPassword": "<<MicrosoftAppPassword>>",
-  "ConnectionName": "<<ConnectionName>>",
-  "ConnectionStrings": {
-    "BlobStorage": "<<BlobStorage Connection String>>"
-
-  },
-  "BlobStorageContainerName": "<<BlobStorageContainerName>>",
-  "UseCardUpdating": "true",
-  "SignInTimeoutSec": "300",
-  "ReportFileFormats": "PDF;HTML;TXT",
-  "RepotsFolderName": "History bot reports"
-}
-```
-
-# Step 5: Create the Teams app packages
+# Step 4: Create the Teams app packages
 
 Create two Teams app packages: one for end-users to install personally, and one to be installed to the experts team.
 
