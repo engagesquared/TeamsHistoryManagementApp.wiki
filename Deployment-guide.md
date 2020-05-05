@@ -62,7 +62,7 @@ Register another Azure AD application in your tenant's directory for a bot servi
            > For uploading history reports to user's OneDrive
 
    4. Click **Add permissions**. (The first time a user accesses this app through the bot, they will need to grant consent.)
-   5. Grant Admin consent for all accounts in the tenant.
+   5. **Grant Admin consent** for all accounts in the tenant.
 
 ![Azure AD app permissions](./.attachments/admin_consent-f35f101f-0b00-4325-9699-15c822662daf.png)
 
