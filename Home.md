@@ -4,7 +4,7 @@
 |-|-|-|-|-|
 
 ## Short description
-This bot provides 3 ways to extract messages:
+This bot provides multiple places to extract messages from:
 - all messages from a team's channel
 - single conversation messages in a channel
 - messages from a group chat.
