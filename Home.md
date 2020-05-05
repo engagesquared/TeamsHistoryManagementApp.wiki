@@ -9,8 +9,11 @@ This bot provides 2 ways to extract all messages from a team's channel, a single
 
 # End-user interacting with the bot:
 
-## Extract history (Chat with bot):
-![bot-chat.gif](./.attachments/bot-chat-c7dfe3cb-cc12-4a24-9e65-5f353f40248a.gif)
+## Extract history (Teams Channel):
+![export_channel.gif](./.attachments/export_channel.gif)
 
 ## Extract history (Message extensions):
-![bot-extention.gif](./.attachments/bot-extention-89ccab5b-2649-4cb4-8902-b89dd2251076.gif)
+![export_extension.gif](./.attachments/export_extension.gif)
+
+## Extract history (Chat):
+![export_chat.gif](./.attachments/export_chat.gif)
