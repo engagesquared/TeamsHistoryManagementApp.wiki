@@ -4,7 +4,12 @@
 |-|-|-|-|-|
 
 ## Short description
-This bot provides 2 ways to extract all messages from a team's channel, a single conversation from a channel or group chat messages. Bot extracts messages in a file and saves this file in user's personal OneDrive.
+This bot provides 3 ways to extract messages:
+- all messages from a team's channel
+- single conversation messages in a channel
+- messages from a group chat.
+
+Bot extracts messages in a file and saves this file in user's personal OneDrive.
 
 
 # End-user interacting with the bot:
