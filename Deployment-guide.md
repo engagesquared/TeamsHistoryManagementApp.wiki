@@ -118,8 +118,6 @@ We recommend that you copy these values into a text file, using an application l
     * appDomain - This is the base domain for the Teams History Bot.
 
 
-
-
 # Step 3. Configure bot - Register your Graph API Azure AD application with your bot
 You can read about bot settings [here](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-manage-settings?view=azure-bot-service-3.0).
 The next step is to register with your bot the Graph API Azure AD application that you just created.
