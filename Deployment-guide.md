@@ -47,7 +47,7 @@ Register another Azure AD application in your tenant's directory for a bot servi
    1. Click **Add a permission** to show the **Request API permissions** pane.
    2. Select  **Microsoft Graph**.
    3. Choose **Delegated permissions** and make sure the permissions you need are selected. This sample requires theses permissions.
-      > Any permission marked as **ADMIN CONSENT REQUIRED** will require both a user and a tenant admin to login, so for your bot tend to stay away from these.
+      > Any permission marked as **ADMIN CONSENT REQUIRED** will require a tenant admin to grant consent for the app. Admin can do it on the bot login pop-up ([documentation](https://docs.microsoft.com/en-us/azure/active-directory/develop/application-consent-experience#common-consent-scenarios)), or clicking "Grant admin consent for [tenant name]" button on the "API permissions" page
 
       - openid
       - profile
