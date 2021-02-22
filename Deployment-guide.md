@@ -138,7 +138,7 @@ The next step is to register with your bot the Graph API Azure AD application th
     5. For **Tenant ID**, enter the directory (tenant) ID that your recorded earlier for your GraphAPI Azure AD app.
 
     6. For **Scopes**, enter the names of the permission you chose from application registration:
-       `openid profile User.Read ChannelMessage.Read.All Chat.Read Files.ReadWrite.All`.
+       `openid profile User.Read ChannelMessage.Read.All Chat.Read Files.Read.All Files.ReadWrite`.
         > **Scopes** takes a case-sensitive, space-separated list of values.
 
 5. Click **Save**.
